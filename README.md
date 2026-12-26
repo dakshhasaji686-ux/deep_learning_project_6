@@ -60,47 +60,6 @@ This project explores Transformer architecture using Python, TensorFlow and Kera
 - Hallucination demonstration.
 - Transformer-based mini application.
 
-## Installation
-
-Create a virtual environment:
-
-```bash
-py -3.13 -m venv .venv
-.venv\Scripts\activate
-```
-
-Install the required libraries:
-
-```bash
-pip install -r requirements.txt
-```
-
-Check the environment:
-
-```bash
-python check_environment.py
-```
-
-## Run the Project
-
-```bash
-jupyter lab
-```
-
-Open `DL_PR6.ipynb` and run all cells sequentially.
-
-## Project Structure
-
-```text
-PR6-TensorFlow-Transformer/
-│
-├── DL_PR6.ipynb
-├── requirements.txt
-├── README.md
-├── check_environment.py
-└── run_windows.bat
-```
-
 ## Learning Outcomes
 - Understanding Transformer architecture.
 - Implementing attention mechanisms using TensorFlow.
@@ -109,10 +68,4 @@ PR6-TensorFlow-Transformer/
 - Performing sentiment analysis and text generation.
 - Evaluating NLP models and their limitations.
 
-## Conclusion
-This project provides practical experience with Transformer architecture, attention mechanisms and pretrained language models using TensorFlow and Keras.
-
-**Language:** Python 3.13.5  
-**Framework:** TensorFlow & Keras  
-**Domain:** Deep Learning and Natural Language Processing (NLP)
 
