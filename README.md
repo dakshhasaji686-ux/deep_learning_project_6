@@ -1,5 +1,7 @@
 
 # PR 6 – Opening the Transformer: Attention, Encoder, Decoder & Inference
+https://drive.google.com/file/d/153b7TwpRpXRNLanpedauvv1L3W28NVPH/view?usp=sharing
+
 
 ## Project Overview
 This project explores Transformer architecture using Python, TensorFlow and Keras. It covers attention mechanisms, encoder and decoder architectures, pretrained language models, text generation and practical NLP applications.
